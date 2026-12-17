@@ -197,7 +197,7 @@
   // Booking calendar (links every weekday to the scheduling page)
   var calGrid = document.getElementById('calGrid'), calTitle = document.getElementById('calTitle');
   if (calGrid) {
-    var BOOK_URL = 'https://zcal.co/i/R4bZKgZv?embed=1&embedType=iframe', now = new Date(), view = new Date(now.getFullYear(), now.getMonth(), 1);
+    var BOOK_URL = 'https://calendly.com/nakul-tsomospring/30min', now = new Date(), view = new Date(now.getFullYear(), now.getMonth(), 1);
     var MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
     function drawCal(){
       var y = view.getFullYear(), m = view.getMonth(), first = (new Date(y, m, 1).getDay() + 6) % 7, days = new Date(y, m + 1, 0).getDate();
